@@ -1,0 +1,17 @@
+{
+  "buffer_minutes": 15,
+  "donations": [
+    {"id":"Market A","meals":80,"ready":60,"expires":240,"cold":true},
+    {"id":"Bakery B","meals":45,"ready":45,"expires":360,"cold":false}
+  ],
+  "recipients": [
+    {"id":"Community Kitchen","capacity":75,"opens":90,"closes":180,"cold":true},
+    {"id":"Neighborhood Pantry","capacity":60,"opens":60,"closes":250,"cold":false}
+  ],
+  "routes": [
+    {"donation":"Market A","recipient":"Community Kitchen","minutes":20,"refrigerated":true},
+    {"donation":"Market A","recipient":"Neighborhood Pantry","minutes":10,"refrigerated":false},
+    {"donation":"Bakery B","recipient":"Community Kitchen","minutes":12},
+    {"donation":"Bakery B","recipient":"Neighborhood Pantry","minutes":18}
+  ]
+}

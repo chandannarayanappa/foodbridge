@@ -1,0 +1,42 @@
+{
+  "allocated_meals": 120,
+  "unallocated_meals": 5,
+  "meal_travel_minutes": 2310,
+  "allocations": [
+    {
+      "donation": "Bakery B",
+      "recipient": "Neighborhood Pantry",
+      "meals": 45,
+      "depart": 45,
+      "arrive": 63,
+      "travel_minutes": 18
+    },
+    {
+      "donation": "Market A",
+      "recipient": "Community Kitchen",
+      "meals": 75,
+      "depart": 70,
+      "arrive": 90,
+      "travel_minutes": 20
+    }
+  ],
+  "unallocated": [
+    {
+      "donation": "Market A",
+      "meals": 5
+    }
+  ],
+  "unfilled": [
+    {
+      "recipient": "Neighborhood Pantry",
+      "meals": 15
+    }
+  ],
+  "excluded_routes": [
+    {
+      "donation": "Market A",
+      "recipient": "Neighborhood Pantry",
+      "reason": "cold-chain requirement not satisfied"
+    }
+  ]
+}
